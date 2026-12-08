@@ -1,0 +1,1 @@
+Dataset: Seaborn Titanic dataset, loaded with sns.load_dataset('titanic'). The notebook uses the selected columns survived, pclass, sex, age, and fare. An internet connection may be required to download the dataset.\n
